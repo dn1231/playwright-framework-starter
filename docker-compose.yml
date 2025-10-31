@@ -1,0 +1,9 @@
+services:
+  tests:
+    build: .
+    environment:
+      - BASE_URL=${BASE_URL:-https://playwright.dev}
+      - WORKERS=${WORKERS:-50%}
+      - RETRIES=${RETRIES:-1}
+    volumes:
+      - ./:/app
